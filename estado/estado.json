@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06",
+ "atualizado_em": "2026-12-08",
  "fontes": {
   "cka#0": {
    "campos": {
@@ -109,7 +109,7 @@
   },
   "futurecom#0": {
    "campos": {
-    "datas_no_site": "5 a 7 de outubro, 2027 | 5 a 7 de outubro de 2027"
+    "datas_no_site": "5 a 7 de outubro, 2027 | 5 A 7 DE OUTUBRO DE 2027 | 5 a 7 de outubro de 2027"
    },
    "trechos": []
   }
@@ -259,6 +259,10 @@
    {
     "data": "2026-11-16",
     "valor": "5 a 7 de outubro, 2027 | 5 a 7 de outubro de 2027"
+   },
+   {
+    "data": "2026-12-08",
+    "valor": "5 a 7 de outubro, 2027 | 5 A 7 DE OUTUBRO DE 2027 | 5 a 7 de outubro de 2027"
    }
   ],
   "devfest_gdg_cloud_sp#0.datas_no_site": [
@@ -268,5 +272,5 @@
    }
   ]
  },
- "dolar": 5.678284
+ "dolar": 5.692859
 }
