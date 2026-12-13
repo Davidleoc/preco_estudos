@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12",
+ "atualizado_em": "2026-12-13",
  "fontes": {
   "cka#0": {
    "campos": {
@@ -109,10 +109,7 @@
   }
  },
  "cupons_lf": [
-  "BFCM26BUNCT",
-  "BFCM26CCCT",
-  "BFCM26ILTCT",
-  "BFCM26K8SCT",
+  "COMBUNDLE25",
   "COMTECHIES20",
   "DCUBE30"
  ],
@@ -266,5 +263,5 @@
    }
   ]
  },
- "dolar": 5.757306
+ "dolar": 5.757748
 }
