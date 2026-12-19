@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18",
+ "atualizado_em": "2026-12-19",
  "fontes": {
   "cka#0": {
    "campos": {
@@ -7,7 +7,6 @@
     "banner_promo": null
    },
    "trechos": [
-    "…(CKA) - Linux Foundation - Education Skip to main content ⛸️ Glide Into Year-End Savings! 40% off sitewide through December 18 | SAVE NOW → Training & Certification Catalog See Full Catalog Certifications In…",
     "…Great exam as a new Kubernetes beginner. The feeling of doing some tricky tasks with very limited time, reflecting real world work situations in an exam is what many other certification exams lack these days. I f…",
     "…onals. 1 2 3 4 5 6 7 8 9 $445 Exam only Enroll Today Get a Quote Bundle & Save Best Value Save 40% on CKA with THRIVE-ONE Annual Subscription Bundle $625 Exam + Full Access Subscription Buy Value Bundle Bun…"
    ]
@@ -18,7 +17,6 @@
     "banner_promo": null
    },
    "trechos": [
-    "…LFCS) - Linux Foundation - Education Skip to main content ⛸️ Glide Into Year-End Savings! 40% off sitewide through December 18 | SAVE NOW → Training & Certification Catalog See Full Catalog Certifications In…",
     "…nd it. 1 2 3 4 5 6 7 8 9 $445 Exam only Enroll Today Get a Quote Bundle & Save Best Value Save 40% on LFCS with THRIVE-ONE Annual Subscription Bundle $625 Exam + Full Access Subscription Buy Value Bundle Bu…"
    ]
   },
@@ -40,7 +38,6 @@
     "banner_promo": null
    },
    "trechos": [
-    "…(PCA) - Linux Foundation - Education Skip to main content ⛸️ Glide Into Year-End Savings! 40% off sitewide through December 18 | SAVE NOW → Training & Certification Catalog See Full Catalog Certifications In…",
     "…guage. 1 2 3 4 5 6 7 8 9 $250 Exam only Enroll Today Get a Quote Bundle & Save Best Value Save 40% on PCA with the THRIVE-ONE Annual Subscription Bundle $495 Exam + Full Access Subscription Buy Value Bundle…"
    ]
   },
@@ -114,6 +111,9 @@
   }
  },
  "cupons_lf": [
+  "12KUBECT",
+  "12PATHCT",
+  "12SUPERCT",
   "COMTECHIES20",
   "DCUBE30",
   "GLIDE26CT"
@@ -268,5 +268,5 @@
    }
   ]
  },
- "dolar": 5.727361
+ "dolar": 5.670663
 }
