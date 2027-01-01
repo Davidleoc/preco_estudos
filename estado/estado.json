@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31",
+ "atualizado_em": "2027-01-01",
  "fontes": {
   "cka#0": {
    "campos": {
@@ -53,9 +53,7 @@
     "parcelas": null,
     "desconto": null
    },
-   "trechos": [
-    "…bal Matricule-se Nov 30% — Dez 20% — Jan valor regular na parcela Ver os lotes Novembro · 30% off · até 30/11, 23:59 Dezembro · 20% off · até 31/12, 23:59 Janeiro · valor regular -- dias -- horas -- min -- s…"
-   ]
+   "trechos": []
   },
   "impacta_infra_cloud#0": {
    "campos": {
@@ -63,9 +61,7 @@
     "parcelas": null,
     "desconto": null
    },
-   "trechos": [
-    "…bal Matricule-se Nov 30% — Dez 20% — Jan valor regular na parcela Ver os lotes Novembro · 30% off · até 30/11, 23:59 Dezembro · 20% off · até 31/12, 23:59 Janeiro · valor regular -- dias -- horas -- min -- s…"
-   ]
+   "trechos": []
   },
   "uninter#0": {
    "campos": {},
@@ -113,8 +109,7 @@
   "12PATHCT",
   "12SUPERCT",
   "COMTECHIES20",
-  "DCUBE30",
-  "GLIDE26CT"
+  "DCUBE30"
  ],
  "historico": {
   "cka#0.preco_prova_usd": [
@@ -266,5 +261,5 @@
    }
   ]
  },
- "dolar": 5.685033
+ "dolar": 5.71724
 }
