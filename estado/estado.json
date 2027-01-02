@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01",
+ "atualizado_em": "2027-01-02",
  "fontes": {
   "cka#0": {
    "campos": {
@@ -105,9 +105,7 @@
   }
  },
  "cupons_lf": [
-  "12KUBECT",
-  "12PATHCT",
-  "12SUPERCT",
+  "COMBUNDLE25",
   "COMTECHIES20",
   "DCUBE30"
  ],
@@ -261,5 +259,5 @@
    }
   ]
  },
- "dolar": 5.71724
+ "dolar": 5.717397
 }
